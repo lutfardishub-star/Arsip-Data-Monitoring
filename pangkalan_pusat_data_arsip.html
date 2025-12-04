@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pangkalan Pusat Data Arsip Dokumen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+  <header class="bg-blue-600 text-white p-5 text-center text-2xl font-bold shadow-md">
+    Pangkalan Pusat Data Arsip Dokumen
+  </header>
+
+  <div class="flex h-[calc(100vh-80px)]">
+    <!-- Sidebar -->
+    <aside class="w-64 bg-white shadow-md p-5 border-r">
+      <h3 class="text-lg font-semibold mb-4">Menu</h3>
+      <ul class="space-y-3">
+        <li class="p-3 bg-gray-200 rounded-lg cursor-pointer hover:bg-blue-100 transition">Dashboard</li>
+        <li class="p-3 bg-gray-200 rounded-lg cursor-pointer hover:bg-blue-100 transition">Upload Dokumen</li>
+        <li class="p-3 bg-gray-200 rounded-lg cursor-pointer hover:bg-blue-100 transition">Kategori Arsip</li>
+        <li class="p-3 bg-gray-200 rounded-lg cursor-pointer hover:bg-blue-100 transition">Pengaturan</li>
+      </ul>
+    </aside>
+
+    <!-- Content -->
+    <main class="flex-1 p-6 overflow-auto">
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="flex justify-between items-center mb-5">
+          <h2 class="text-xl font-semibold">Daftar Arsip Dokumen</h2>
+          <button class="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-md transition">+ Upload Dokumen</button>
+        </div>
+
+        <div class="overflow-hidden rounded-lg shadow-md">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-blue-600 text-white">
+              <tr>
+                <th class="p-3">Nama Dokumen</th>
+                <th class="p-3">Kategori</th>
+                <th class="p-3">Tanggal Upload</th>
+                <th class="p-3">Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b hover:bg-gray-100 transition">
+                <td class="p-3">Contoh_Dokumen.pdf</td>
+                <td class="p-3">Administrasi</td>
+                <td class="p-3">02-12-2025</td>
+                <td class="p-3"><button class="px-4 py-1 bg-blue-500 hover:bg-blue-600 text-white rounded-lg transition">Lihat</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</body>
+</html>
